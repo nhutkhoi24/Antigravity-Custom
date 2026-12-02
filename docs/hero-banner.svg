@@ -1,0 +1,90 @@
+<svg width="1280" height="360" viewBox="0 0 1280 360" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1280" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070709"/>
+      <stop offset="55%" stop-color="#0C0D12"/>
+      <stop offset="100%" stop-color="#13080C"/>
+    </linearGradient>
+    <radialGradient id="crimsonGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(990 175) rotate(135) scale(360 280)">
+      <stop offset="0%" stop-color="#E50914" stop-opacity="0.30"/>
+      <stop offset="50%" stop-color="#7F1D1D" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#070709" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="silverGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(220 90) rotate(25) scale(420 220)">
+      <stop offset="0%" stop-color="#F4F4F5" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#070709" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="strokeRing" x1="840" y1="45" x2="1150" y2="315" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.72"/>
+      <stop offset="52%" stop-color="#E50914" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.12"/>
+    </linearGradient>
+    <linearGradient id="hairline" x1="0" y1="0" x2="1280" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#FFFFFF" stop-opacity="0.22"/>
+      <stop offset="75%" stop-color="#E50914" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="microGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#FFFFFF" stroke-opacity="0.035" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Base canvas -->
+  <rect width="1280" height="360" rx="18" fill="url(#bgGrad)"/>
+  <rect width="1280" height="360" rx="18" fill="url(#microGrid)"/>
+  <rect width="1280" height="360" rx="18" fill="url(#crimsonGlow)"/>
+  <rect width="1280" height="360" rx="18" fill="url(#silverGlow)"/>
+  <rect x="0.75" y="0.75" width="1278.5" height="358.5" rx="17.25" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1.5"/>
+
+  <!-- Cinema letterbox accents -->
+  <line x1="64" y1="42" x2="1216" y2="42" stroke="url(#hairline)" stroke-width="1"/>
+  <line x1="64" y1="318" x2="1216" y2="318" stroke="url(#hairline)" stroke-width="1"/>
+
+  <!-- Viewfinder corners -->
+  <path d="M36 62V36H62" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1.5"/>
+  <path d="M1244 62V36H1218" stroke="#E50914" stroke-opacity="0.75" stroke-width="1.5"/>
+  <path d="M36 298V324H62" stroke="#FFFFFF" stroke-opacity="0.25" stroke-width="1.5"/>
+  <path d="M1244 298V324H1218" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1.5"/>
+
+  <!-- Right monochrome eclipse emblem -->
+  <g transform="translate(995 180)">
+    <circle r="118" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="1" stroke-dasharray="4 6"/>
+    <circle r="92" stroke="url(#strokeRing)" stroke-width="2"/>
+    <circle r="66" fill="#09090B" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="1"/>
+    <!-- Minimal delta / orbit glyph -->
+    <path d="M0 -42L36 28H16L0 -5L-16 28H-36L0 -42Z" fill="#FAFAFA"/>
+    <path d="M-24 14L28 -14" stroke="#E50914" stroke-width="2.5" stroke-linecap="round"/>
+    <circle cx="54" cy="-74" r="5" fill="#E50914"/>
+    <circle cx="-86" cy="34" r="3" fill="#FFFFFF" fill-opacity="0.65"/>
+  </g>
+
+  <!-- Left editorial typography -->
+  <g transform="translate(84 96)">
+    <!-- Mod pill -->
+    <rect x="0" y="0" width="248" height="28" rx="14" fill="#FFFFFF" fill-opacity="0.06" stroke="#FFFFFF" stroke-opacity="0.14"/>
+    <circle cx="16" cy="14" r="4" fill="#E50914"/>
+    <text x="29" y="18.5" fill="#D4D4D8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="1.6">MOD BY NHUTKHOI24 · V1.0</text>
+
+    <!-- Main title -->
+    <text x="0" y="92" fill="#FAFAFA" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="58" font-weight="800" letter-spacing="-1.5">Antigravity Studio</text>
+
+    <!-- Subtitle -->
+    <text x="2" y="130" fill="#A1A1AA" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="19" font-weight="400">Native Rust CDP theme engine, monochrome anime intro, ink reveal &amp; live 4K video.</text>
+
+    <!-- Spec chips -->
+    <g transform="translate(0 158)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600">
+      <rect x="0" y="0" width="118" height="28" rx="7" fill="#18181B" stroke="#27272A"/>
+      <text x="59" y="18" text-anchor="middle" fill="#E4E4E7">RUST 1.80+</text>
+
+      <rect x="130" y="0" width="128" height="28" rx="7" fill="#18181B" stroke="#27272A"/>
+      <text x="194" y="18" text-anchor="middle" fill="#34D399">~1.7 MB RAM</text>
+
+      <rect x="270" y="0" width="166" height="28" rx="7" fill="#18181B" stroke="#27272A"/>
+      <text x="353" y="18" text-anchor="middle" fill="#E4E4E7">ZERO APP.ASAR PATCH</text>
+
+      <rect x="448" y="0" width="124" height="28" rx="7" fill="#18181B" stroke="#27272A"/>
+      <text x="510" y="18" text-anchor="middle" fill="#F87171">10 PALETTES</text>
+    </g>
+  </g>
+</svg>
