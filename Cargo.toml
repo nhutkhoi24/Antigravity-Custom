@@ -1,0 +1,40 @@
+[package]
+name = "nk24-studio"
+version = "1.0.0"
+edition = "2021"
+authors = ["nhutkhoi24"]
+description = "Antigravity Studio by nhutkhoi24 — Ultra-fast Rust CDP theme engine, video background, B&W anime intro & quota HUD"
+license = "MIT"
+
+[lib]
+name = "nk24_studio"
+path = "src/lib.rs"
+
+[[bin]]
+name = "nk24-studio"
+path = "src/main.rs"
+
+[[bin]]
+name = "nk24-studio-daemon"
+path = "src/bin/daemon.rs"
+
+[dependencies]
+base64 = "0.22"
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["preserve_order"] }
+
+[target.'cfg(windows)'.dependencies]
+windows-sys = { version = "0.59", features = [
+    "Win32_Foundation",
+    "Win32_System_Console",
+    "Win32_System_Memory",
+    "Win32_System_ProcessStatus",
+    "Win32_System_Threading",
+] }
+
+[profile.release]
+opt-level = "s"
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true

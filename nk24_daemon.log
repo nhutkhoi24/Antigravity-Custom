@@ -1,0 +1,12 @@
+[2026-12-02T01:08:32.811Z] Rust theme daemon started (PID 2816, os=windows, mediaPort=47821, portFile=C:\Users\nhutk\AppData\Roaming\antigravity\DevToolsActivePort, watchThemes=false).
+[2026-12-02T01:08:33.193Z] Attached target 3A46308A28A67D041C28322AF18BD5D8 (https://127.0.0.1:53055/?project=outside-of-project)
+[2026-12-02T01:12:47.832Z] Rust theme daemon started (PID 21092, os=windows, mediaPort=47821, portFile=C:\Users\nhutk\AppData\Roaming\antigravity\DevToolsActivePort, watchThemes=false).
+[2026-12-02T01:12:48.196Z] Attached target B6C376B0F22849F0C171D2127279F259 (https://127.0.0.1:51771/c/0c8c8055-14f4-4771-9a2c-3ab083c36177?project=outside-of-project&tab=review)
+[2026-12-02T01:12:54.649Z] Attached target 39F0A9559A281033E768DD391391BC37 (https://127.0.0.1:58601/#t=ded8c12869556ef8e41e4b63f1d27784)
+[2026-12-02T01:13:11.488Z] Attached target AB8AF2A439AA803264ADAC52F4E8C6B0 (https://127.0.0.1:58186/#t=abf1ca0b772ca1a79ea2707091f7f04e)
+[2026-12-02T01:13:32.388Z] Attached target 63A6716E7CA687E20496D6D9E2C3A205 (https://127.0.0.1:56093/)
+[2026-12-02T01:17:43.898Z] Detected dist/nk24_bundle.js update; hot-reloading attached pages.
+[2026-12-02T01:17:47.665Z] Rust theme daemon started (PID 2172, os=windows, mediaPort=47821, portFile=C:\Users\nhutk\AppData\Roaming\antigravity\DevToolsActivePort, watchThemes=false).
+[2026-12-02T01:17:47.929Z] Attached target 63A6716E7CA687E20496D6D9E2C3A205 (https://127.0.0.1:56093/c/0c8c8055-14f4-4771-9a2c-3ab083c36177?project=outside-of-project)
+[2026-12-02T01:19:01.892Z] Rust theme daemon started (PID 43112, os=windows, mediaPort=47821, portFile=C:\Users\nhutk\AppData\Roaming\antigravity\DevToolsActivePort, watchThemes=false).
+[2026-12-02T01:19:02.109Z] Attached target 63A6716E7CA687E20496D6D9E2C3A205 (https://127.0.0.1:56093/c/0c8c8055-14f4-4771-9a2c-3ab083c36177?project=outside-of-project)
